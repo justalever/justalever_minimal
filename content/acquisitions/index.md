@@ -57,7 +57,6 @@ buybox:
       - "$250k to $400k SDE"
       - "Recurring or repeat revenue"
       - "Existing team or support in place"
-      - "Runnable in about 5 to 15 hours a week"
   - title: "Especially interested in"
     items:
       - "B2B services"
@@ -94,7 +93,7 @@ approach:
       - "Knowledge, relationships, and responsibilities that need to transfer"
 ---
 
-I’ve spent more than 10 years designing and building software, and I currently work at Patreon. I like understanding how something works, finding the friction, and making it easier for people to use.
+I’ve spent more than 10 years designing and building software. I like understanding how something works, finding the friction, and making it easier for people to use.
 
 I’ve also run three short-term rentals, managing teams, day-to-day operations, and finances. That work taught me to pay attention to the less visible parts of a business: clear responsibilities, reliable processes, and following through.
 
