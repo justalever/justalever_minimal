@@ -7,7 +7,7 @@ pygmentsCodeFences = true
 pygmentsUseClasses = true
 
 [params]
-  description = "Andy Leverenz – Product Designer and Engineer"
+  description = "Andy Leverenz, Senior Product Designer for platform, admin tools and AI workflows. St. Charles, Missouri, remote."
   author = "Andy Leverenz"
   dark = "auto"
   highlight = true

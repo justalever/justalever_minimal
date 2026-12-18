@@ -2,7 +2,7 @@
 title = "A bit about me"
 +++
 
-I’m a product designer and developer from St. Louis, Missouri. I design, code, teach, and write in the ever evolving world of the web.
+I’m a senior product designer in St. Charles, Missouri, working remotely. I design platform and admin tools, AI workflows and the design systems behind them, and I write code too.
 
 I have [failed often](/failures) and [sometimes succeeded](/projects).
 

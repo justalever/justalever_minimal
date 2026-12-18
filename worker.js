@@ -3,7 +3,7 @@
 const REDIRECTS = {
   "/foli": "https://work.justalever.com",
   "/work": "https://work.justalever.com",
-  "/resume": "https://www.craft.me/s/6tTdmDYGFbCJiZ",
+  "/resume": "https://work.justalever.com/resume",
 };
 
 export default {
