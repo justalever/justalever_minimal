@@ -11,6 +11,16 @@ If you'd like to see my product design portfolio [please contact me](/contact).
 
 [Rails UI](https://railsui.com) – Professionally designed UI components & templates made exclusively for Ruby on Rails.
 
+[Bitty Course](https://bittycourse.com) - Video course hosting for creators.
+
+[The Independent Economy](https://independenteconomy.co) - A publication with plain-English teardowns of small businesses, and money for people who work for themselves.
+
+[Just Media Works](https://justmediaworks.com) - Specialized marketing agencies for essential service businesses.
+
+[AffidavitReady](https://affidavitready.com) - Small-estate affidavit packets for families settling an estate without probate.
+
+[Warmth](https://apps.apple.com/app/warmth-blue-light-filter/id6815354131) - A small menu bar app that warms your Mac's display.
+
 #### Past stuff
 
 [webcrunch.com](https://webcrunch.com) - a publication and [YouTube channel](https://youtube.com/webcrunch) for the independent web developer, designer, entrepreneur, and maker who aspires to solve many of their own problems with design + code.

@@ -4,7 +4,33 @@ title: "⚰️ The Product Graveyard"
 
 Product ideas that either sucked, people didn't want, or I lost interest in. Some I spent months on and others were done in a weekend.
 
-_Last updated Sep 24. 2026_
+_Last updated Dec 31. 2026_
+
+👎 HostRulebook - Short-term rental permit packets by city - Digital Products
+
+👎 Kalshi Edge - Scanner and paper trader for prediction markets - Closed it when the data showed no edge. No real money lost.
+
+👎 Kinno - Shared family organizer for web, iOS, and Android - SaaS
+
+👎 Maverick Scout - Maintenance and towing companion for Ford Maverick owners - App
+
+👎 Tinnitus Compass - Private tinnitus management app - App
+
+👎 Federal Contract History - Plain-English timelines of how federal contracts changed - SaaS/API
+
+👎 Typebound - Free browser-based book editor that exports EPUBs - Web app
+
+👎 SatsMatcher - See what your spending would be worth in Bitcoin - App
+
+👎 PortalPro - Branded client portals for freelancers - SaaS
+
+👎 PotluckPool - Group money pooling - SaaS
+
+👎 Color Romance - Romance-themed coloring pages - Digital Products
+
+👎 CalenBooks - Calendly + QuickBooks integration - SaaS
+
+👎 Bitcoin invoice generator - SaaS
 
 👎 PoolFlow - Pool services booking widget and checkout - SaaS
 
