@@ -67,10 +67,12 @@ buybox:
       - "Facility maintenance"
       - "RV and boat storage"
       - "Website maintenance and support"
+      - "Pack and ship, mailbox, and print centers"
+      - "Multi-location businesses I can grow into a group"
   - title: "Probably not a fit"
     items:
       - "Restaurants"
-      - "Retail"
+      - "Single-location retail with no room to grow"
       - "Trend e-commerce"
       - "Amazon-dependent businesses"
       - "Affiliate or ad businesses"
@@ -96,5 +98,7 @@ approach:
 I’ve spent more than 10 years designing and building software. I like understanding how something works, finding the friction, and making it easier for people to use.
 
 I’ve also run three short-term rentals, managing teams, day-to-day operations, and finances. That work taught me to pay attention to the less visible parts of a business: clear responsibilities, reliable processes, and following through.
+
+Before that, I worked at a UPS Store for years. I know shipping, mailboxes, and print from behind the counter.
 
 I’m approaching this search as an individual and a first-time buyer. I’d bring product and technical experience, a habit of improving systems, and a willingness to learn from the person who knows the business best.
