@@ -44,7 +44,11 @@
     {{ $resources = $resources | append (resources.Get "css/syntax.css") -}}
 {{ end -}}
 
-{{ $css := $resources | resources.Concat "css/style.css" | minify }}
+{{ if .IsHome -}}
+    {{ $resources = $resources | append (resources.Get "css/home.css") -}}
+{{ end -}}
+
+{{ $css := $resources | resources.Concat (cond .IsHome "css/home-bundle.css" "css/style.css") | minify }}
 {{ printf `<link rel="stylesheet" href="%s">` $css.RelPermalink | safeHTML }}
 
 <title>{{ .Title }}</title>

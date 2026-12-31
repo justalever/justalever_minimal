@@ -1,0 +1,251 @@
+/* Homepage only. Loaded after the shared styles. */
+:root {
+  --home-ink: #1d2528;
+  --home-body: #465256;
+  --home-line: #dfe3e4;
+  --home-link: #1d4ed8;
+  --home-button: #14212b;
+  --home-button-hover: #263a49;
+  --home-button-text: #fff;
+}
+
+#content .hero,
+#content .section-head,
+#content .hero-actions {
+  display: flex;
+}
+
+#content .hero {
+  gap: 64px;
+  align-items: center;
+  margin-top: 48px;
+}
+
+#content .hero-copy {
+  flex: 1;
+  min-width: 0;
+}
+
+#content .hero h1 {
+  color: var(--home-ink);
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+  margin: 0;
+  text-wrap: balance;
+}
+
+#content .hero-copy p {
+  color: var(--home-body);
+  font-size: 18px;
+  line-height: 1.6;
+  margin: 20px 0 0;
+  max-width: 34em;
+  text-wrap: pretty;
+}
+
+#content .hero-actions {
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 24px;
+  margin-top: 32px;
+}
+
+main#content a {
+  color: var(--home-link);
+}
+
+#content a:focus-visible {
+  outline: 2px solid var(--home-link);
+  outline-offset: 4px;
+  border-radius: 8px;
+}
+
+#content .hero-actions a {
+  padding: 10px 0;
+  font-weight: 500;
+}
+
+main#content .hero-actions .button {
+  background: var(--home-button);
+  color: var(--home-button-text);
+  padding: 10px 20px;
+  border-radius: 8px;
+}
+
+#content .hero-actions .button:hover {
+  background: var(--home-button-hover);
+  text-decoration: none;
+}
+
+/* The header avatar covers small screens, so the words come first there. */
+#content .hero-photo {
+  display: none;
+}
+
+#content .building {
+  margin-top: 72px;
+}
+
+#content .section-head {
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+#content h2 {
+  color: var(--home-ink);
+  font-size: 22px;
+  letter-spacing: -0.015em;
+  margin: 0;
+}
+
+#content .products {
+  display: grid;
+  gap: 40px 32px;
+}
+
+#content .product:hover {
+  text-decoration: none;
+}
+
+#content .product img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--home-line);
+  border-radius: 12px;
+}
+
+#content .product h3 {
+  color: var(--home-ink);
+  font-size: 18px;
+  margin: 16px 0 0;
+}
+
+#content .product:hover h3 {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+#content .product p {
+  color: var(--home-body);
+  margin: 4px 0 0;
+  text-wrap: pretty;
+}
+
+#content .graveyard {
+  border-top: 1px solid var(--home-line);
+  margin-top: 72px;
+  padding-top: 40px;
+}
+
+#content .graveyard-count {
+  color: var(--home-ink);
+  font-size: 96px;
+  font-weight: 700;
+  letter-spacing: -0.05em;
+  line-height: 0.8;
+  margin: 0 0 28px;
+}
+
+#content .graveyard-names {
+  color: var(--home-body);
+  margin: 12px 0 0;
+  max-width: 38em;
+}
+
+#content .graveyard-names + p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  margin: 20px 0 0;
+  font-weight: 500;
+}
+
+.socials {
+  margin-top: 56px;
+}
+
+.socials a svg {
+  fill: #6b7679;
+}
+
+footer#footer {
+  color: #6b7679;
+  padding-bottom: 40px;
+}
+
+@media (min-width: 770px) {
+  body {
+    width: min(100% - 64px, 960px);
+    padding: 0;
+  }
+
+  header#banner nav {
+    margin-right: -8px;
+  }
+
+  header#banner .intro-img {
+    display: none;
+  }
+
+  #content .hero h1 {
+    font-size: 44px;
+  }
+
+  #content .hero-photo {
+    display: block;
+    flex: none;
+    width: 34%;
+    height: auto;
+    border-radius: 12px;
+  }
+
+  #content .products {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  #content .building,
+  #content .graveyard {
+    margin-top: 96px;
+  }
+
+  #content .graveyard {
+    display: grid;
+    grid-template-columns: 34% minmax(0, 1fr);
+    gap: 32px;
+    padding-top: 56px;
+  }
+
+  #content .graveyard-count {
+    font-size: 160px;
+    margin: 0;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --home-ink: #f3f5f5;
+    --home-body: #b9c1c3;
+    --home-line: #2d3335;
+    --home-link: #82b0ff;
+    --home-button: #f3f5f5;
+    --home-button-hover: #d5dbdc;
+    --home-button-text: #14212b;
+  }
+
+  .socials a svg {
+    fill: #98a2a5;
+  }
+
+  .socials a:hover svg {
+    fill: #f3f5f5;
+  }
+
+  footer#footer {
+    color: #98a2a5;
+  }
+}

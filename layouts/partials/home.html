@@ -1,36 +1,46 @@
-<div class="intro-copy">
-  <h1>Senior product designer for platform, admin tools and AI workflows.</h1>
-  <p>I design complex workflows, and the guardrails that let AI agents help without breaking trust. I govern design systems and ship production code in Rails. Based in St. Charles, Missouri, working remotely.</p>
+<section class="hero">
+  <div class="hero-copy">
+    <h1>Senior product designer for platform, admin tools and AI workflows.</h1>
+    <p>I design complex workflows, and the guardrails that let AI agents help without breaking trust. I govern design systems and ship production code in Rails. Based in St. Charles, Missouri, working remotely.</p>
+    <div class="hero-actions">
+      <a class="button" href="/work">See my work</a>
+      <a href="https://work.justalever.com/resume">Résumé</a>
+      <a href="/contact">Get in touch</a>
+    </div>
+  </div>
+  <img class="hero-photo" src="/home/andy.webp" width="720" height="864" alt="Andy Leverenz smiling in a dark button-down shirt">
+</section>
 
-  <ul class="intro-list">
-    <li>
-      <a href="/projects" title="projects">View projects</a>
-    </li>
-    <li>
-      <a href="/work" title="work">See work</a>
-    </li>
-    <li>
-      <a href="https://work.justalever.com/resume" title="résumé">Résumé</a>
-    </li>
-    <li>
-      <a href="/contact" title="contact">Get in touch</a>
-    </li>
-  </ul>
+<section class="building">
+  <div class="section-head">
+    <h2>Currently building</h2>
+    <a href="/projects">All projects</a>
+  </div>
+  <div class="products">
+    <a class="product" href="https://homeschoolfox.com">
+      <img src="/home/homeschool-fox.webp" width="960" height="600" alt="Homeschool Fox dashboard on desktop and phone">
+      <h3>Homeschool Fox</h3>
+      <p>Homeschool logging software for families</p>
+    </a>
+    <a class="product" href="https://railsui.com">
+      <img src="/home/rails-ui.webp" width="960" height="600" alt="Rails UI homepage">
+      <h3>Rails UI</h3>
+      <p>Professionally designed UI components and templates for Ruby on Rails</p>
+    </a>
+  </div>
+</section>
 
-  <p>Currently building</p>
-  <ul class="intro-list">
-    <li>
-      <a href="https://homeschoolfox.com">Homeschool Fox</a>
-      <span>homeschool logging software for families</span>
-    </li>
-    <li>
-      <a href="https://railsui.com">Rails UI</a>
-      <span>professionally designed UI components and templates for Ruby on Rails</span>
-    </li>
-  </ul>
-
-  <p>Also: <a href="/failures" title="Product graveyard">Graveyard</a> and <a href="/ideas" title="Ideas">Ideas</a>.</p>
-</div>
+{{ with site.GetPage "/failures" -}}
+{{ $buried := findRE `(?m)^👎 .+$` .RawContent -}}
+<section class="graveyard">
+  <p class="graveyard-count">{{ len $buried }}</p>
+  <div>
+    <h2>Things I tried that didn’t make it</h2>
+    <p class="graveyard-names">{{ range $i, $line := first 8 $buried }}{{ if $i }}, {{ end }}{{ index (split (strings.TrimPrefix "👎 " $line) " - ") 0 }}{{ end }} and more.</p>
+    <p><a href="/failures">Visit the graveyard</a> <a href="/ideas">See what I might build next</a></p>
+  </div>
+</section>
+{{ end -}}
 
 <ul class="socials">
   <li>
