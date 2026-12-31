@@ -51,6 +51,7 @@ buybox:
       - "3x SDE or less"
       - "5+ years in business"
       - "St. Charles County or greater St. Louis, within about an hour of St. Charles"
+      - "Open to buying the real estate with the business"
   - title: "Smaller online business"
     items:
       - "$400k to $1.25M purchase price"
