@@ -10,7 +10,6 @@
 }
 
 #content .hero,
-#content .section-head,
 #content .hero-actions {
   display: flex;
 }
@@ -88,13 +87,6 @@ main#content .hero-actions .button {
   margin-top: 72px;
 }
 
-#content .section-head {
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 16px;
-  margin-bottom: 20px;
-}
-
 #content h2 {
   color: var(--home-ink);
   font-size: 22px;
@@ -104,6 +96,7 @@ main#content .hero-actions .button {
 
 #content .products {
   display: grid;
+  margin-top: 20px;
   gap: 40px 32px;
 }
 
