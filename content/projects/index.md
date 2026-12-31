@@ -11,8 +11,6 @@ If you'd like to see my product design portfolio [please contact me](/contact).
 
 [Rails UI](https://railsui.com) – Professionally designed UI components & templates made exclusively for Ruby on Rails.
 
-[Bitty Course](https://bittycourse.com) - Video course hosting for creators.
-
 [The Independent Economy](https://independenteconomy.co) - A publication with plain-English teardowns of small businesses, and money for people who work for themselves.
 
 [Just Media Works](https://justmediaworks.com) - Specialized marketing agencies for essential service businesses.
