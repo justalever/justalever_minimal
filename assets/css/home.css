@@ -172,15 +172,6 @@ footer#footer {
 }
 
 @media (min-width: 770px) {
-  body {
-    width: min(100% - 64px, 960px);
-    padding: 0;
-  }
-
-  header#banner nav {
-    margin-right: -8px;
-  }
-
   header#banner .intro-img {
     display: none;
   }
