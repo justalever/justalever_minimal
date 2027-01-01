@@ -17,12 +17,12 @@ interests:
       - "Small software products"
       - "Digital products"
       - "Other online businesses with paying customers and a useful place in their lives"
-  - title: "Local service businesses"
+  - title: "Local businesses"
     items:
       - "Businesses around St. Louis"
-      - "Reliable service"
-      - "Good systems"
-      - "Strong customer relationships"
+      - "Customers who come back on a schedule or contract"
+      - "A team doing the work, not just the owner"
+      - "Room to grow with more people, routes, or locations"
 criteria:
   - title: "A business that works today"
     items:
@@ -70,6 +70,7 @@ buybox:
       - "Website maintenance and support"
       - "Pack and ship, mailbox, and print centers"
       - "Multi-location businesses I can grow into a group"
+      - "Light manufacturing with repeat B2B customers"
   - title: "Probably not a fit"
     items:
       - "Restaurants"
