@@ -13,8 +13,6 @@ Making our services _automatic_ was a big goal of mine so we could take on more 
 
 At one point I spent a ton of time developing an idea of "productizing" our services so our clients could effectively be on retainer for a monthly fee.
 
-![pricing](https://f001.backblazeb2.com/file/justalever/pricing.jpg)
-
 We had tiers with different offerings across each and a pricing model that on paper seemed pretty awesome. Unfortunately, it never caught on. We landed most clients on a per-project basis which was easier from both sides' perspectives.
 
 I think if your brand is large enough you could start to offer these types of services as a product. I think we just weren't there yet and needed to either shift to more of a "product" in our marketing or ditch the concept entirely which is what we did.
