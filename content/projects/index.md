@@ -3,7 +3,7 @@ title: "👨‍💻 Projects"
 description: "Projects I'm currently interested in and working on"
 ---
 
-If you'd like to see my product design portfolio [please contact me](/contact).
+My product design portfolio is at [work.justalever.com](https://work.justalever.com). It needs a password, so [email me](mailto:hey@justalever.com) for access.
 
 #### Current projects
 
